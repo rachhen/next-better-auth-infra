@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  allowedDevOrigins: ["dear-orca-ultimate.ngrok-free.app"],
 };
 
 export default nextConfig;
